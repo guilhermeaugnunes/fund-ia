@@ -53,7 +53,6 @@ pip install numpy matplotlib pytest ipykernel
 * **`ModuleNotFoundError: No module named 'matplotlib'` (ou `'numpy'`)**: o kernel selecionado não tem os pacotes instalados. Troque o kernel no canto superior direito ou rode `%pip install numpy matplotlib` em uma célula e reinicie o kernel (**Restart**).
 * **`NameError`**: ocorre quando uma célula anterior falhou ou não foi executada. Corrija a primeira célula e clique em **Restart → Run All**.
 
-Para mais detalhes, consulte [docs/guia_notebook_antigravity.md](docs/guia_notebook_antigravity.md).
 
 ---
 
